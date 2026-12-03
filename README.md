@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,50:3b82f6,100:60a5fa&height=120&section=header&text=Manoel%20Victor&fontSize=42&fontColor=ffffff&animation=twinkling" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=60A5FA&center=true&vCenter=true&width=700&lines=Bacharel+em+Tecnologia+da+Informação;TypeScript+%26+Next.js;Arquitetura+%7C+Performance+%7C+Código+Limpo;Soluções+orientadas+a+negócios)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=60A5FA&center=true&vCenter=true&width=700&lines=Bacharel+em+Sistemas+de+Informa%C3%A7%C3%A3o;TypeScript+%26+Next.js;Arquitetura+|+Performance+|+C%C3%B3digo+Limpo;Solu%C3%A7%C3%B5es+orientadas+a+neg%C3%B3cios)](https://git.io/typing-svg)
 
 <br/>
 
